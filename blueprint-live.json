@@ -1,0 +1,13 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": { "title": "Halden", "description": "Award-style WordPress block theme + plugin for a fine-dining restaurant: live-capacity reservations, menu manager, real-time 3D dish.", "author": "Axelink Systems" },
+	"landingPage": "/",
+	"preferredVersions": { "php": "8.3", "wp": "latest" },
+	"features": { "networking": true },
+	"login": true,
+	"steps": [
+		{ "step": "installPlugin", "pluginData": { "resource": "git:directory", "url": "https://github.com/mkhizerkhan208/halden-wordpress", "ref": "main", "refType": "branch", "path": "plugin/halden-core" }, "options": { "activate": true, "targetFolderName": "halden-core" } },
+		{ "step": "installTheme", "themeData": { "resource": "git:directory", "url": "https://github.com/mkhizerkhan208/halden-wordpress", "ref": "main", "refType": "branch", "path": "theme/halden" }, "options": { "activate": true, "targetFolderName": "halden" } },
+		{ "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; halden_seed_demo();" }
+	]
+}

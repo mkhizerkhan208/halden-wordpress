@@ -1,0 +1,36 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","className":"h-header-wrap"} /-->
+
+<!-- wp:group {"tagName":"main","anchor":"main","className":"h-main h-journal","style":{"spacing":{"padding":{"top":"calc(var(--wp--custom--header-height) + var(--wp--preset--spacing--50))","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group h-main h-journal" id="main" style="padding-top:calc(var(--wp--custom--header-height) + var(--wp--preset--spacing--50));padding-bottom:var(--wp--preset--spacing--60)">
+	<!-- wp:group {"align":"wide","className":"h-journal__head","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide h-journal__head">
+		<!-- wp:paragraph {"className":"is-style-eyebrow"} --><p class="is-style-eyebrow">Search</p><!-- /wp:paragraph -->
+		<!-- wp:query-title {"type":"search"} /--><!-- wp:search {"label":"Search","showLabel":false,"buttonText":"Search"} /-->
+	</div>
+	<!-- /wp:group -->
+	<!-- wp:query {"queryId":1,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide","className":"h-posts"} -->
+	<div class="wp-block-query alignwide h-posts">
+		<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+			<!-- wp:group {"className":"h-post-card","layout":{"type":"default"}} -->
+			<div class="wp-block-group h-post-card">
+				<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/5","className":"h-post-card__img"} /-->
+				<!-- wp:group {"className":"h-post-card__meta","layout":{"type":"flex","flexWrap":"wrap"}} -->
+				<div class="wp-block-group h-post-card__meta"><!-- wp:post-terms {"term":"category"} /--><!-- wp:post-date /--></div>
+				<!-- /wp:group -->
+				<!-- wp:post-title {"level":2,"isLink":true,"className":"h-post-card__title"} /-->
+				<!-- wp:post-excerpt {"className":"h-post-card__excerpt"} /-->
+			</div>
+			<!-- /wp:group -->
+		<!-- /wp:post-template -->
+		<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+			<!-- wp:query-pagination-previous /--><!-- wp:query-pagination-numbers /--><!-- wp:query-pagination-next /-->
+		<!-- /wp:query-pagination -->
+		<!-- wp:query-no-results -->
+			<!-- wp:paragraph --><p>No journal entries yet.</p><!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->
