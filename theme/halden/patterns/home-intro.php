@@ -22,7 +22,7 @@ $img = static fn( $f ) => esc_url( get_theme_file_uri( 'assets/img/' . $f ) );
 		<!-- wp:column {"width":"38%","className":"h-intro__col-a"} -->
 		<div class="wp-block-column h-intro__col-a" style="flex-basis:38%">
 			<!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"is-style-parallax h-intro__img-a"} -->
-			<figure class="wp-block-image size-large is-style-parallax h-intro__img-a"><img src="<?php echo $img( 'oysters-ice.jpg' ); ?>" alt="Fresh oysters on crushed ice with lemon wedges"/></figure>
+			<figure class="wp-block-image size-large is-style-parallax h-intro__img-a"><img src="<?php echo $img( 'oysters-ice.webp' ); ?>" alt="Fresh oysters on crushed ice with lemon wedges"/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->
@@ -39,7 +39,7 @@ $img = static fn( $f ) => esc_url( get_theme_file_uri( 'assets/img/' . $f ) );
 		<!-- wp:column {"width":"38%","className":"h-intro__col-c"} -->
 		<div class="wp-block-column h-intro__col-c" style="flex-basis:38%">
 			<!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"is-style-parallax h-intro__img-c"} -->
-			<figure class="wp-block-image size-large is-style-parallax h-intro__img-c"><img src="<?php echo $img( 'oven-fire.jpg' ); ?>" alt="Logs burning inside a brick oven"/></figure>
+			<figure class="wp-block-image size-large is-style-parallax h-intro__img-c"><img src="<?php echo $img( 'oven-fire.webp' ); ?>" alt="Logs burning inside a brick oven"/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->

@@ -16,16 +16,16 @@ if ( ! empty( $a['ids'] ) ) {
 	}
 } else {
 	$demo = array(
-		array( 'room-dark.jpg', 'Timber-lined dining room with candlelit tables' ),
-		array( 'plating-tattoo.jpg', 'Chefs plating small courses on the pass' ),
-		array( 'oysters-ice.jpg', 'Fresh oysters on crushed ice with lemon' ),
-		array( 'oven-fire.jpg', 'Logs burning inside a brick oven' ),
-		array( 'wine-pour.jpg', 'Red wine being poured into a glass' ),
-		array( 'long-table.jpg', 'A long table set for a dinner party with flowers and candles' ),
-		array( 'dish-hake.jpg', 'A plated fish course' ),
-		array( 'grill-smoke.jpg', 'Meat cooking on a grill over open flame and smoke' ),
-		array( 'bread.jpg', 'Hands holding a freshly baked loaf of sourdough' ),
-		array( 'candles.jpg', 'A candle glowing on a table at night' ),
+		array( 'room-dark.webp', 'Timber-lined dining room with candlelit tables' ),
+		array( 'plating-tattoo.webp', 'Chefs plating small courses on the pass' ),
+		array( 'oysters-ice.webp', 'Fresh oysters on crushed ice with lemon' ),
+		array( 'oven-fire.webp', 'Logs burning inside a brick oven' ),
+		array( 'wine-pour.webp', 'Red wine being poured into a glass' ),
+		array( 'long-table.webp', 'A long table set for a dinner party with flowers and candles' ),
+		array( 'dish-hake.webp', 'A plated fish course' ),
+		array( 'grill-smoke.webp', 'Meat cooking on a grill over open flame and smoke' ),
+		array( 'bread.webp', 'Hands holding a freshly baked loaf of sourdough' ),
+		array( 'candles.webp', 'A candle glowing on a table at night' ),
 	);
 	$map = (array) get_option( 'halden_demo_media', array() );
 	foreach ( $demo as list( $file, $alt ) ) {

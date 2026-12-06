@@ -16,7 +16,7 @@ $img = static fn( $f ) => esc_url( get_theme_file_uri( 'assets/img/' . $f ) );
 		<!-- wp:column {"verticalAlignment":"center","width":"56%"} -->
 		<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:56%">
 			<!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"is-style-parallax h-teaser__img"} -->
-			<figure class="wp-block-image size-large is-style-parallax h-teaser__img"><img src="<?php echo $img( 'long-table.jpg' ); ?>" alt="A long table set for a dinner party with flowers and candles"/></figure>
+			<figure class="wp-block-image size-large is-style-parallax h-teaser__img"><img src="<?php echo $img( 'long-table.webp' ); ?>" alt="A long table set for a dinner party with flowers and candles"/></figure>
 			<!-- /wp:image -->
 		</div>
 		<!-- /wp:column -->

@@ -9,9 +9,9 @@ defined( 'ABSPATH' ) || exit;
 
 $a      = $attributes;
 $spaces = array(
-	array( 'The Chef’s Counter', '6–10 guests', 'Eight stools at the hearth, cooked for by Mara herself. A menu written for the night.', 'From $2,400', 'plating-tweezers.jpg', 'A chef garnishing a small dish at the counter' ),
-	array( 'The Cellar Room', '12–18 guests', 'Stone walls, one long oak table and 400 bottles. Wine-led dinners and quiet celebrations.', 'From $4,800', 'table-glow.jpg', 'A long table set with plates and candles' ),
-	array( 'The Whole Loft', '30–60 guests', 'The entire restaurant and harbor deck: rehearsal dinners, launches and long summer evenings.', 'From $18,000', 'long-table.jpg', 'A long dinner-party table with flowers and candles' ),
+	array( 'The Chef’s Counter', '6–10 guests', 'Eight stools at the hearth, cooked for by Mara herself. A menu written for the night.', 'From $2,400', 'plating-tweezers.webp', 'A chef garnishing a small dish at the counter' ),
+	array( 'The Cellar Room', '12–18 guests', 'Stone walls, one long oak table and 400 bottles. Wine-led dinners and quiet celebrations.', 'From $4,800', 'table-glow.webp', 'A long table set with plates and candles' ),
+	array( 'The Whole Loft', '30–60 guests', 'The entire restaurant and harbor deck: rehearsal dinners, launches and long summer evenings.', 'From $18,000', 'long-table.webp', 'A long dinner-party table with flowers and candles' ),
 );
 ?>
 <section <?php echo halden_wrapper( 'h-events', array( 'data-h-events' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>>

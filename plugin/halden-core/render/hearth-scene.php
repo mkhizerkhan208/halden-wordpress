@@ -23,7 +23,7 @@ $stages = array(
 <section <?php echo halden_wrapper( 'h-hearth', array( 'data-h-hearth' => esc_url( $model ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>>
 	<div class="h-hearth__sticky">
 		<div class="h-hearth__stage">
-			<img class="h-hearth__poster" src="<?php echo esc_url( halden_theme_img( 'dish-render.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Three seared scallops on a beurre blanc with microgreens and petals, on a dark stoneware plate (3D render)', 'halden-core' ); ?>" loading="lazy" decoding="async">
+			<img class="h-hearth__poster" src="<?php echo esc_url( halden_theme_img( 'dish-render.webp' ) ); ?>" alt="<?php esc_attr_e( 'Three seared scallops on a beurre blanc with microgreens and petals, on a dark stoneware plate (3D render)', 'halden-core' ); ?>" loading="lazy" decoding="async">
 			<canvas class="h-hearth__canvas" aria-hidden="true"></canvas>
 			<div class="h-hearth__vignette" aria-hidden="true"></div>
 		</div>

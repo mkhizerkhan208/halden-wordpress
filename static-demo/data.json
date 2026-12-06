@@ -1,0 +1,653 @@
+{
+ "menu": {
+  "courses": [
+   {
+    "slug": "raw-cured",
+    "name": "Raw & Cured"
+   },
+   {
+    "slug": "from-the-hearth",
+    "name": "From the Hearth"
+   },
+   {
+    "slug": "garden",
+    "name": "Garden"
+   },
+   {
+    "slug": "mains",
+    "name": "Mains"
+   },
+   {
+    "slug": "sweet",
+    "name": "Sweet"
+   },
+   {
+    "slug": "bar",
+    "name": "Bar"
+   }
+  ],
+  "dishes": [
+   {
+    "id": 44,
+    "title": "Port Wren oysters",
+    "desc": "Half a dozen, cucumber mignonette, smoked kelp.",
+    "price": 24,
+    "priceText": "$24 half dozen",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Damariscotta River, ME",
+    "course": "raw-cured",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-oysters-ice-768x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-oysters-ice-768x1024.webp",
+    "alt": "Fresh oysters on crushed ice with lemon wedges"
+   },
+   {
+    "id": 45,
+    "title": "Embered oyster",
+    "desc": "Roasted in the shell over oak, seaweed brown butter.",
+    "price": 6,
+    "priceText": "$6 ea",
+    "signature": true,
+    "tasting": 1,
+    "pairing": "NV Grower Champagne, Vallée de la Marne",
+    "origin": "Damariscotta River, ME",
+    "course": "raw-cured",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-oyster-single-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-oyster-single-768x1152.webp",
+    "alt": "A single oyster shell on a dark surface"
+   },
+   {
+    "id": 46,
+    "title": "Razor clams",
+    "desc": "Sea buckthorn, nasturtium, cured egg yolk.",
+    "price": 22,
+    "priceText": "$22",
+    "signature": false,
+    "tasting": 2,
+    "pairing": "2023 Muscadet Sèvre et Maine sur lie",
+    "origin": "Casco Bay, ME",
+    "course": "raw-cured",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-razor-clams-1024x725.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-razor-clams-768x544.webp",
+    "alt": "Razor clams with orange sauce and microgreens on a white plate"
+   },
+   {
+    "id": 47,
+    "title": "Cured halibut",
+    "desc": "Burnt cucumber, horseradish whey, dill oil.",
+    "price": 21,
+    "priceText": "$21",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Day boat, Port Wren",
+    "course": "raw-cured",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-small-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-small-768x1152.webp",
+    "alt": "A small plated course on a dark ceramic dish beside a glass of wine"
+   },
+   {
+    "id": 48,
+    "title": "Hearth bread",
+    "desc": "Sourdough baked in the embers, cultured butter, whey caramel.",
+    "price": 9,
+    "priceText": "$9",
+    "signature": false,
+    "tasting": 3,
+    "pairing": "2022 Grüner Veltliner, Kamptal",
+    "origin": "Heritage wheat, Aroostook County",
+    "course": "from-the-hearth",
+    "diet": [
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-bread-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-bread-768x1151.webp",
+    "alt": "Hands holding a freshly baked loaf of sourdough"
+   },
+   {
+    "id": 49,
+    "title": "Mussels, cider &amp; lardo",
+    "desc": "Mussels opened over the fire in dry cider, smoked lardo, grilled bread.",
+    "price": 21,
+    "priceText": "$21",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Pemaquid, ME",
+    "course": "from-the-hearth",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-mussels-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-mussels-768x1152.webp",
+    "alt": "Cooked mussels arranged in a circle on a plate"
+   },
+   {
+    "id": 50,
+    "title": "Coal-roasted mushrooms",
+    "desc": "Hen of the woods, confit egg yolk, pine salt.",
+    "price": 18,
+    "priceText": "$18",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Foraged, Lincoln County",
+    "course": "from-the-hearth",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-mushrooms-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-mushrooms-768x1152.webp",
+    "alt": "A cluster of brown mushrooms on a black background"
+   },
+   {
+    "id": 51,
+    "title": "Scallop, brown butter, smoke",
+    "desc": "Diver scallops seared over oak, beurre blanc with brown butter, lovage oil.",
+    "price": 32,
+    "priceText": "$32",
+    "signature": true,
+    "tasting": 4,
+    "pairing": "2021 Chablis 1er Cru, Montée de Tonnerre",
+    "origin": "Hand-dived, Damariscotta",
+    "course": "from-the-hearth",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-sauce-jug-1024x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-sauce-jug-768x768.webp",
+    "alt": "Sauce being poured from a small jug over a plated dish"
+   },
+   {
+    "id": 52,
+    "title": "Beetroot in its own juice",
+    "desc": "Goat curd, sorrel, toasted buckwheat.",
+    "price": 17,
+    "priceText": "$17",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Two Coves Farm",
+    "course": "garden",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-swoosh-1024x768.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-swoosh-768x576.webp",
+    "alt": "A plated dish with a dark sauce swoosh on a white plate"
+   },
+   {
+    "id": 53,
+    "title": "Charred carrots",
+    "desc": "Black garlic, carrot-top salsa verde, hazelnut.",
+    "price": 16,
+    "priceText": "$16",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Two Coves Farm",
+    "course": "garden",
+    "diet": [
+     {
+      "slug": "contains-nuts",
+      "name": "Contains nuts",
+      "abbr": "N"
+     },
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegan",
+      "name": "Vegan",
+      "abbr": "VG"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-black-bowl-750x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-black-bowl-768x1049.webp",
+    "alt": "A cooked dish served on a black round plate"
+   },
+   {
+    "id": 54,
+    "title": "Late tomatoes",
+    "desc": "Smoked tomato water, lovage, rye crumb.",
+    "price": 16,
+    "priceText": "$16",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Two Coves Farm",
+    "course": "garden",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "vegan",
+      "name": "Vegan",
+      "abbr": "VG"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-bowl-dark-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-bowl-dark-768x1152.webp",
+    "alt": "A colourful dish in a white bowl in low light, a glass of white wine behind"
+   },
+   {
+    "id": 55,
+    "title": "Halibut, mussel butter",
+    "desc": "Line-caught halibut, sea herbs, mussel butter sauce.",
+    "price": 48,
+    "priceText": "$48",
+    "signature": false,
+    "tasting": 5,
+    "pairing": "2020 Saint-Aubin, Burgundy",
+    "origin": "Day boat, Port Wren",
+    "course": "mains",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "shellfish",
+      "name": "Shellfish",
+      "abbr": "SF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-halibut-1024x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-halibut-768x768.webp",
+    "alt": "A white plate topped with fish and vegetables"
+   },
+   {
+    "id": 56,
+    "title": "Hake over oak",
+    "desc": "Saffron, fennel, smoked potato.",
+    "price": 42,
+    "priceText": "$42",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Gulf of Maine",
+    "course": "mains",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-hake-1024x682.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-hake-768x512.webp",
+    "alt": "A plated fish course"
+   },
+   {
+    "id": 57,
+    "title": "Dry-aged ribeye",
+    "desc": "45-day dry-aged, bone marrow, charred onion, ember jus.",
+    "price": 136,
+    "priceText": "$136 for two",
+    "signature": true,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "North Star Farm, Waldoboro",
+    "course": "mains",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-ribeye-1024x683.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-ribeye-768x512.webp",
+    "alt": "Grilled meat on a black pan"
+   },
+   {
+    "id": 58,
+    "title": "Duck, cherry, beet",
+    "desc": "Aged duck roasted on the bone, sour cherry, beet.",
+    "price": 52,
+    "priceText": "$52",
+    "signature": false,
+    "tasting": 6,
+    "pairing": "2019 Pinot Noir, Willamette Valley",
+    "origin": "Hidden Brook Farm",
+    "course": "mains",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-dark-plate-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-dark-plate-768x1152.webp",
+    "alt": "A plate of food on a table beside a glass of wine"
+   },
+   {
+    "id": 59,
+    "title": "Lamb, smoked yoghurt",
+    "desc": "Lamb loin cooked over vine cuttings, smoked yoghurt, charred greens.",
+    "price": 54,
+    "priceText": "$54",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "Seal Cove, ME",
+    "course": "mains",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dish-dim-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dish-dim-768x1152.webp",
+    "alt": "A fine-dining dish with wine in dim light"
+   },
+   {
+    "id": 60,
+    "title": "Dark chocolate, cherry",
+    "desc": "70% chocolate fondant, cherry, crème fraîche.",
+    "price": 16,
+    "priceText": "$16",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "",
+    "course": "sweet",
+    "diet": [
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-choc-1024x682.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-choc-768x512.webp",
+    "alt": "A chocolate cake with strawberry and berries on a white plate"
+   },
+   {
+    "id": 61,
+    "title": "Burnt honey custard",
+    "desc": "Caramel tuile, flaked sea salt.",
+    "price": 15,
+    "priceText": "$15",
+    "signature": false,
+    "tasting": 7,
+    "pairing": "2017 Sauternes, half glass",
+    "origin": "Wildflower honey, Union",
+    "course": "sweet",
+    "diet": [
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-custard-1024x682.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-custard-768x512.webp",
+    "alt": "A caramel custard with a caramel shard in a white bowl"
+   },
+   {
+    "id": 62,
+    "title": "Pistachio &amp; elderflower",
+    "desc": "Pistachio sponge, elderflower cream, white chocolate.",
+    "price": 17,
+    "priceText": "$17",
+    "signature": true,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "",
+    "course": "sweet",
+    "diet": [
+     {
+      "slug": "contains-nuts",
+      "name": "Contains nuts",
+      "abbr": "N"
+     },
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-pistachio-1024x682.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-pistachio-768x512.webp",
+    "alt": "A green dessert with edible flowers and gold dust"
+   },
+   {
+    "id": 63,
+    "title": "Brown-butter ice cream",
+    "desc": "Sour apple, oat crumble, cider caramel.",
+    "price": 14,
+    "priceText": "$14",
+    "signature": false,
+    "tasting": 8,
+    "pairing": "Ice cider, Northeast Kingdom",
+    "origin": "",
+    "course": "sweet",
+    "diet": [
+     {
+      "slug": "vegetarian",
+      "name": "Vegetarian",
+      "abbr": "V"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-dessert-bowl-1024x682.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-dessert-bowl-768x512.webp",
+    "alt": "Ice cream with nuts and an orange crisp in a ceramic bowl"
+   },
+   {
+    "id": 64,
+    "title": "Smoked Old Fashioned",
+    "desc": "Rye, maple, oak smoke, orange.",
+    "price": 19,
+    "priceText": "$19",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "",
+    "course": "bar",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegan",
+      "name": "Vegan",
+      "abbr": "VG"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-oldfashioned-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-oldfashioned-768x1152.webp",
+    "alt": "A bartender pouring amber liquid into a glass with ice"
+   },
+   {
+    "id": 65,
+    "title": "The Wharf Manhattan",
+    "desc": "Bourbon, sweet vermouth, salt-cured cherry.",
+    "price": 18,
+    "priceText": "$18",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "",
+    "course": "bar",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "vegan",
+      "name": "Vegan",
+      "abbr": "VG"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-cocktail-red-1024x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-cocktail-red-768x768.webp",
+    "alt": "A dark cocktail with a cherry in a stemmed glass"
+   },
+   {
+    "id": 66,
+    "title": "Sea buckthorn spritz",
+    "desc": "Zero-proof: sea buckthorn, thyme, tonic.",
+    "price": 12,
+    "priceText": "$12",
+    "signature": false,
+    "tasting": 0,
+    "pairing": "",
+    "origin": "",
+    "course": "bar",
+    "diet": [
+     {
+      "slug": "dairy-free",
+      "name": "Dairy-free",
+      "abbr": "DF"
+     },
+     {
+      "slug": "gluten-free",
+      "name": "Gluten-free",
+      "abbr": "GF"
+     },
+     {
+      "slug": "vegan",
+      "name": "Vegan",
+      "abbr": "VG"
+     }
+    ],
+    "image": "/wp-content/uploads/2026/12/halden-zero-proof-683x1024.webp",
+    "imageSm": "/wp-content/uploads/2026/12/halden-zero-proof-768x1152.webp",
+    "alt": "Three colourful drinks on a dark reflective surface"
+   }
+  ]
+ }
+}

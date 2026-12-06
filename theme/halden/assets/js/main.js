@@ -74,14 +74,14 @@
 		const tick = () => {
 			if (finished) return;
 			const elapsed = performance.now() - start;
-			const target = Math.min(100, Math.max((done / total) * 100, 0) * 0.7 + Math.min(elapsed / 1700, 1) * 30);
+			const target = Math.min(100, Math.max((done / total) * 100, 0) * 0.7 + Math.min(elapsed / 950, 1) * 30);
 			shown += (target - shown) * 0.12;
 			if (out) out.textContent = String(Math.round(shown));
-			if ((shown > 98 || (done >= total && elapsed > 1600)) && elapsed > 1500) finish();
+			if ((shown > 98 || (done >= total && elapsed > 950)) && elapsed > 900) finish();
 			else requestAnimationFrame(tick);
 		};
 		requestAnimationFrame(tick);
-		setTimeout(finish, 5000); // never hold the page hostage
+		setTimeout(finish, 2200); // never hold the page hostage
 	});
 
 	/* ---------------------------------------------------------------- page transitions */

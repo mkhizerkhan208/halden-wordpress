@@ -11,7 +11,7 @@ add_action(
 	'after_setup_theme',
 	static function () {
 		add_theme_support( 'editor-styles' );
-		add_editor_style( array( halden_fonts_url(), 'assets/css/main.css' ) );
+		add_editor_style( array( 'assets/css/fonts.css', 'assets/css/main.css' ) );
 		add_theme_support( 'responsive-embeds' );
 		add_theme_support( 'post-thumbnails' );
 		remove_theme_support( 'core-block-patterns' );
@@ -19,14 +19,14 @@ add_action(
 );
 
 function halden_fonts_url(): string {
-	return 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Instrument+Sans:wght@400..700&display=swap';
+	return get_theme_file_uri( 'assets/css/fonts.css' );
 }
 
 add_action(
 	'wp_enqueue_scripts',
 	static function () {
 		$v = HALDEN_THEME_VERSION;
-		wp_enqueue_style( 'halden-fonts', halden_fonts_url(), array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters
+		wp_enqueue_style( 'halden-fonts', halden_fonts_url(), array(), $v );
 		wp_enqueue_style( 'halden', get_theme_file_uri( 'assets/css/main.css' ), array(), $v );
 
 		wp_register_script( 'gsap', 'https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js', array(), '3.12.5', array( 'in_footer' => true ) );
@@ -39,7 +39,10 @@ add_action(
 add_action(
 	'wp_head',
 	static function () {
-		echo '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://cdn.jsdelivr.net">' . "\n";
+		foreach ( array( 'fraunces-normal-300-600-latin', 'instrument-sans-normal-400-700-latin' ) as $font ) {
+			echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( "assets/fonts/$font.woff2" ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+		}
+		echo '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>' . "\n";
 		echo '<meta name="theme-color" content="#0f0d0b">' . "\n";
 		echo '<link rel="icon" href="' . esc_url( get_theme_file_uri( 'assets/img/favicon.svg' ) ) . '" type="image/svg+xml">' . "\n";
 		// Decide before first paint whether the preloader runs (first visit of the session only) — no flash either way.

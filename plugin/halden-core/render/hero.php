@@ -13,9 +13,9 @@ $heading = (string) $a['heading'];
 $parts   = preg_split( '/(?<=\.)\s+/', $heading, 2 );
 $title   = esc_html( $parts[0] ) . ( isset( $parts[1] ) ? '<br><em>' . esc_html( $parts[1] ) . '</em>' : '' );
 $imgs    = array(
-	array( 'image1', 'hero-pour.jpg', 'A chef spooning sauce over a plated dish in low light' ),
-	array( 'image2', 'hearth-fire.jpg', 'Flames rising through a charcoal grill' ),
-	array( 'image3', 'room-round.jpg', 'A dimly lit dining room with set tables' ),
+	array( 'image1', 'hero-pour.webp', 'A chef spooning sauce over a plated dish in low light' ),
+	array( 'image2', 'hearth-fire.webp', 'Flames rising through a charcoal grill' ),
+	array( 'image3', 'room-round.webp', 'A dimly lit dining room with set tables' ),
 );
 ?>
 <section <?php echo halden_wrapper( 'h-hero', array( 'data-h-hero' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>>

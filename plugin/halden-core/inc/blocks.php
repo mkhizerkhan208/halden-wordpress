@@ -10,8 +10,8 @@ add_action( 'init', 'halden_register_blocks' );
 
 function halden_register_blocks(): void {
 	$v = HALDEN_CORE_VERSION;
-	wp_register_style( 'halden-leaflet', 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css', array(), '1.9.4' );
-	wp_register_script( 'halden-leaflet', 'https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js', array(), '1.9.4', true );
+	wp_register_style( 'halden-leaflet', HALDEN_CORE_URL . 'assets/vendor/leaflet/leaflet.css', array(), '1.9.4' );
+	wp_register_script( 'halden-leaflet', HALDEN_CORE_URL . 'assets/vendor/leaflet/leaflet.js', array(), '1.9.4', true );
 	wp_register_style( 'halden-blocks', HALDEN_CORE_URL . 'assets/blocks.css', array(), $v );
 	wp_register_script( 'halden-blocks-view', HALDEN_CORE_URL . 'assets/blocks-view.js', array(), $v, array( 'strategy' => 'defer', 'in_footer' => true ) );
 	wp_localize_script(
@@ -40,7 +40,7 @@ function halden_register_blocks(): void {
 	// ES modules (WP 6.5+ Script Modules API): Three.js from a CDN, mapped through WordPress's import map.
 	if ( function_exists( 'wp_register_script_module' ) ) {
 		$three = 'https://cdn.jsdelivr.net/npm/three@0.169.0/';
-		wp_register_script_module( 'three', $three . 'build/three.module.js', array(), '0.169.0' );
+		wp_register_script_module( 'three', $three . 'build/three.module.min.js', array(), '0.169.0' );
 		$addons = array( 'loaders/GLTFLoader.js', 'environments/RoomEnvironment.js', 'postprocessing/EffectComposer.js', 'postprocessing/RenderPass.js', 'postprocessing/UnrealBloomPass.js', 'postprocessing/OutputPass.js', 'postprocessing/ShaderPass.js', 'postprocessing/Pass.js', 'shaders/CopyShader.js', 'shaders/LuminosityHighPassShader.js', 'shaders/OutputShader.js' );
 		foreach ( $addons as $addon ) {
 			wp_register_script_module( 'three/addons/' . $addon, $three . 'examples/jsm/' . $addon, array( 'three' ), '0.169.0' );
@@ -85,7 +85,7 @@ function halden_register_blocks(): void {
 				'heading' => $str( 'Page title' ),
 				'text'    => $str( '' ),
 				'image'   => $str( '' ),
-				'demo'    => $str( 'room-dark.jpg' ),
+				'demo'    => $str( 'room-dark.webp' ),
 				'align'   => $str( 'full' ),
 			),
 		),

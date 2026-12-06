@@ -22,14 +22,14 @@ $timeline = array(
 			<?php if ( $a['image'] ) : ?>
 				<img src="<?php echo esc_url( $a['image'] ); ?>" alt="<?php echo esc_attr( sprintf( __( 'Chef %s plating at the pass', 'halden-core' ), $a['name'] ) ); ?>" loading="lazy" data-h-parallax>
 			<?php else : ?>
-				<?php echo halden_demo_img( 'plating-hands.jpg', 'large', __( 'A chef’s hands placing herbs on a small plated course with tweezers', 'halden-core' ), array( 'data-h-parallax' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<?php echo halden_demo_img( 'plating-hands.webp', 'large', __( 'A chef’s hands placing herbs on a small plated course with tweezers', 'halden-core' ), array( 'data-h-parallax' => '' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 			<?php endif; ?>
 		</figure>
 		<figure class="h-chef__inset" data-h-wipe>
 			<?php if ( $a['image2'] ) : ?>
 				<img src="<?php echo esc_url( $a['image2'] ); ?>" alt="" loading="lazy">
 			<?php else : ?>
-				<?php echo halden_demo_img( 'fire-chef.jpg', 'medium_large', __( 'A cook tending a wood fire in a steel smoker', 'halden-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+				<?php echo halden_demo_img( 'fire-chef.webp', 'medium_large', __( 'A cook tending a wood fire in a steel smoker', 'halden-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 			<?php endif; ?>
 		</figure>
 	</div>

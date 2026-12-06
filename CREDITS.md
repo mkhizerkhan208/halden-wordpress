@@ -51,13 +51,13 @@ All photographs are from [Unsplash](https://unsplash.com) and used under the [Un
 
 `assets/models/dish.glb` and `assets/img/dish-render.jpg` were modelled, shaded and rendered in Blender for this project (script: `blender/build_dish.py`). Original work.
 
-## Libraries (loaded from jsDelivr)
+## Libraries
 
 - [GSAP 3.12](https://gsap.com) + ScrollTrigger: standard GSAP license (free)
 - [Lenis 1.1](https://github.com/darkroomengineering/lenis): MIT
 - [Three.js r169](https://threejs.org): MIT
-- [Leaflet 1.9](https://leafletjs.com): BSD-2-Clause. Map data © OpenStreetMap contributors (ODbL)
+- [Leaflet 1.9](https://leafletjs.com): BSD-2-Clause, bundled in `plugin/halden-core/assets/vendor/leaflet`. Map data © OpenStreetMap contributors (ODbL)
 
 ## Fonts
 
-[Fraunces](https://fonts.google.com/specimen/Fraunces) and [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans), both under the SIL Open Font License, served by Google Fonts.
+[Fraunces](https://fonts.google.com/specimen/Fraunces) and [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans), both under the SIL Open Font License. They are self-hosted in `theme/halden/assets/fonts` (Latin and Latin Extended).

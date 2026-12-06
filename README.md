@@ -2,7 +2,9 @@
 
 A website for a wood-fire tasting restaurant, built as a **custom WordPress block theme and companion plugin**. It was written from scratch, with no page builder and no premium plugins. It is a showcase by [Axelink Systems](https://axelinksystems.com). *Halden, its team and Port Wren, Maine are fictional.*
 
-▶ **[Open the live demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/mkhizerkhan208/halden-wordpress/main/blueprint-live.json)**. The whole site runs in your browser through WordPress Playground, wp-admin included. The first load takes 1–2 minutes while WordPress boots and imports the demo content.
+▶ **[Open the live site](https://halden.axelinksystems.com/)**. It opens instantly: a static snapshot of the WordPress front end on Cloudflare, with the forms answered by a small Worker using the plugin's rules (`static-demo/`).
+
+▶ **[Try it with wp-admin](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/mkhizerkhan208/halden-wordpress/main/blueprint-live.json)**. The whole site runs in your browser through WordPress Playground, wp-admin included. The first load takes 1–2 minutes while WordPress boots and imports the demo content.
 
 ## What's inside
 
@@ -64,6 +66,10 @@ A website for a wood-fire tasting restaurant, built as a **custom WordPress bloc
 - Templates, template parts and 12 patterns. Every page can be edited in **Appearance → Editor**.
 - Block styles: heading reveal, statement, eyebrow, parallax image and ghost button.
 
+### Performance
+- Fonts, Leaflet and all theme images are served from the site itself; the two main fonts are preloaded.
+- Images are WebP; WordPress builds responsive sizes for the media library. Three.js loads as a minified ES module.
+
 ## Run it locally
 
 ```bash
@@ -74,7 +80,9 @@ npx @wp-playground/cli server --port 9402 \
   --blueprint blueprint.json --login
 ```
 
-Then open http://127.0.0.1:9402. To install on a normal WordPress site, upload `plugin/halden-core` and `theme/halden` (zips are in `dist/`). Activate both, then go to **Reservations → Settings → Import demo content**.
+Then open http://127.0.0.1:9402.
+
+To rebuild the instant static preview (with the server running): `cd static-demo`, `node export.mjs http://127.0.0.1:9402 public`, `npx wrangler deploy`. To install on a normal WordPress site, upload `plugin/halden-core` and `theme/halden` (zips are in `dist/`). Activate both, then go to **Reservations → Settings → Import demo content**.
 
 ## Honest notes
 - The reviews in the "Kind words" section are **placeholders** and are labelled as such on the page.
